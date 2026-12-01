@@ -57,7 +57,7 @@
     "underscore": "^1.13.8",
     "bfj": "^9.1.4",
     "ejs": "^7.0.2",
-    "glob": "^14.0.3",
+    "glob": "^14.0.7",
     "@openzeppelin/upgrades-core": {
       "minimatch": "^11.0.1"
     },
